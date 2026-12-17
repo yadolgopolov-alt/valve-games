@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Ігри Valve - Опитування</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<header id="shapka">
+    <h1>Культові ігри Valve</h1>
+    <p>Опитування для гравців та фанатів</p>
+</header>
+
+<nav class="menu">
+    <a href="index.html">Головна</a>
+    <a href="media.html">Мультимедіа</a>
+    <a href="form.html">Опитування</a>
+</nav>
+
+<main class="content">
+
+    <section class="block">
+        <h2>Пройдіть коротке опитування</h2>
+        <p>Розкажіть, які ігри від Valve подобаються саме вам.</p>
+
+        <form class="my-form">
+            <div class="form-group">
+                <label for="username">Ваше ім'я або нікнейм *:</label>
+                <input type="text" id="username" name="username" placeholder="Введіть ваше ім'я" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Електронна пошта *:</label>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="hours">Приблизно скільки годин ви провели в іграх Valve?</label>
+                <input type="number" id="hours" name="hours" min="0" placeholder="Наприклад: 120">
+            </div>
+
+            <div class="form-group options-list">
+                <p>Яка ваша улюблена гра від Valve?</p>
+                <label><input type="radio" name="fav_game" value="hl2"> Half-Life 2</label>
+                <label><input type="radio" name="fav_game" value="tf2"> Team Fortress 2</label>
+                <label><input type="radio" name="fav_game" value="portal2"> Portal 2</label>
+                <label><input type="radio" name="fav_game" value="cs2"> Counter-Strike 2</label>
+            </div>
+
+            <div class="form-group options-list">
+                <p>Що вам найбільше подобається в іграх Valve?</p>
+                <label><input type="checkbox" name="like_gameplay" value="yes"> Цікавий геймплей та фізика</label>
+                <label><input type="checkbox" name="like_story" value="yes"> Сюжет та атмосфера</label>
+                <label><input type="checkbox" name="like_multiplayer" value="yes"> Мультиплеєр та гра з друзями</label>
+                <label><input type="checkbox" name="like_humor" value="yes"> Гумор і персонажі</label>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="btn-send">Надіслати</button>
+                <button type="reset" class="btn-clear">Очистити</button>
+            </div>
+        </form>
+    </section>
+
+</main>
+
+<footer id="podval">
+    <p>Практична робота з інформатики. Долгополов Ярослав, 11-В клас</p>
+</footer>
+
+</body>
+</html>

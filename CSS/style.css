@@ -1,0 +1,233 @@
+body {
+    background-color: darkslategray;
+    color: whitesmoke;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#shapka {
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid darkorange;
+}
+
+#shapka h1 {
+    margin: 0;
+    color: white;
+}
+
+#shapka p {
+    color: lightgray;
+    margin-top: 5px;
+}
+
+/* Меню на Flexbox */
+.menu {
+    background-color: dimgray;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: darkslategray;
+    border: 1px solid black;
+}
+
+.menu a:hover {
+    background-color: darkorange;
+    color: black;
+}
+
+.content {
+    width: 900px;
+    margin: 20px auto;
+}
+
+.block {
+    background-color: black;
+    border: 2px solid dimgray;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: darkorange;
+    margin-top: 0;
+}
+
+.flex-box {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.main-img {
+    width: 300px;
+    border: 2px solid dimgray;
+}
+
+.razdelitel {
+    display: block;
+    width: 400px;
+    margin: 15px auto;
+}
+
+/* Таблиця */
+.my-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.my-table th, .my-table td {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: left;
+}
+
+.my-table th {
+    background-color: darkorange;
+    color: black;
+}
+
+#podval {
+    background-color: black;
+    color: lightgray;
+    text-align: center;
+    padding: 15px;
+    border-top: 2px solid dimgray;
+    margin-top: 30px;
+}
+
+/* Якірні посилання на сторінці мультимедіа */
+.anchors {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.anchors a {
+    color: darkorange;
+    text-decoration: none;
+    border: 1px solid darkorange;
+    padding: 6px 12px;
+}
+
+.anchors a:hover {
+    background-color: darkorange;
+    color: black;
+}
+
+/* Галерея */
+.gallery-box {
+    display: flex;
+    gap: 20px;
+}
+
+.photo-card {
+    width: 50%;
+    text-align: center;
+}
+
+.photo-card img {
+    width: 100%;
+    border: 2px solid dimgray;
+}
+
+/* Відео та аудіо */
+.media-player {
+    width: 100%;
+    max-width: 600px;
+    border: 2px solid dimgray;
+    display: block;
+    margin-top: 10px;
+}
+
+.audio-player {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 10px;
+}
+
+/* Зовнішні посилання */
+.ext-link {
+    color: darkorange;
+}
+
+.ext-link:hover {
+    color: white;
+}
+
+/* Оформлення форми */
+.my-form {
+    max-width: 500px;
+    margin-top: 15px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.my-form input[type="text"],
+.my-form input[type="email"],
+.my-form input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    background-color: darkslategray;
+    color: white;
+    border: 1px solid gray;
+    box-sizing: border-box;
+}
+
+.options-list p {
+    margin-bottom: 8px;
+    color: lightgray;
+}
+
+.options-list label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-send {
+    background-color: darkorange;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-send:hover {
+    background-color: orange;
+}
+
+.btn-clear {
+    background-color: dimgray;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.btn-clear:hover {
+    background-color: gray;
+}
